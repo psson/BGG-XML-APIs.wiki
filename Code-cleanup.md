@@ -1,0 +1,1 @@
+I need to go through the code to make functions more consistent and easier to use. There are probably some need for refactoring.
