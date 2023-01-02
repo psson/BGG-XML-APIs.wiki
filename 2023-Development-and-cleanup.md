@@ -1,8 +1,8 @@
 The current state of the project is not satisfactory and needs som structured work
 
 # Goals
-* Export results to text files
+* [Export results to text files](https://github.com/psson/BGG-XML-APIs/wiki/Export-results-to-text-files)
 * Improve calls to BGG XML API and API2
-* Config file(s)
-* Upgrade to "Explore Diversity" function
+* [Configuration files](https://github.com/psson/BGG-XML-APIs/wiki/Configuration-files)
+* [Upgrade to "Explore Diversity" function](https://github.com/psson/BGG-XML-APIs/wiki/Upgrade-to-%22Explore-Diversity%22-function)
 * GUI
