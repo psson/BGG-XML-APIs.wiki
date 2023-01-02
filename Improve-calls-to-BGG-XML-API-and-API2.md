@@ -1,0 +1,2 @@
+Currently all functions do their own calls to the BGG XML APIs. This can probably be improved by making a few downloads for the functions to use. Code probably could look for already downloaded XML-files and use that data.
+Functions could ask if a new download should be made or possibly have a switch for downloading with the default being not to download.
