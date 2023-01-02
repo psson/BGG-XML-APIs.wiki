@@ -1,6 +1,7 @@
 The current state of the project is not satisfactory and needs som structured work
 
 # Goals
+* Code cleanup
 * [Export results to text files](https://github.com/psson/BGG-XML-APIs/wiki/Export-results-to-text-files)
 * Improve calls to BGG XML API and API2
 * [Configuration files](https://github.com/psson/BGG-XML-APIs/wiki/Configuration-files)
