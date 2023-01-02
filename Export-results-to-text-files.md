@@ -1,0 +1,3 @@
+Many of the current functions either rely on the user piping the output to clip or do the piping natively. While this works each function should at least have the option of output to text file, especially if I manage to create a GUI that allow the user to run multiple exports at once.
+
+The actual output to file is probably easy, but I will need to decide on a consistent way to handle it across all functions.
