@@ -33,13 +33,11 @@ To perform predefined searches for a list of text strings, you can use the "Sear
 
 Open Visual Studio Code and create a new file called "searches.code-search".
 
-Open the "searches.code-search" file and add the text strings you want to search for, one string per line. For example:
+Open the "searches.code-search" file and add the text strings you want to search for, one string per line. For example:  
 
-python
-Copy code
-\# TODO:
-\# FIXME:
-\# BUG:
+\# TODO:  
+\# FIXME:  
+\# BUG:  
 Save the file.
 
 Open the folder or workspace that contains the files you want to search in Visual Studio Code.
