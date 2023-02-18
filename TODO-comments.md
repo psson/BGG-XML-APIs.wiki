@@ -37,9 +37,9 @@ Open the "searches.code-search" file and add the text strings you want to search
 
 python
 Copy code
-# TODO:
-# FIXME:
-# BUG:
+\# TODO:
+\# FIXME:
+\# BUG:
 Save the file.
 
 Open the folder or workspace that contains the files you want to search in Visual Studio Code.
