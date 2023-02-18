@@ -8,4 +8,4 @@ The current state of the project is not satisfactory and needs som structured wo
 * [Upgrade to "Explore Diversity" function](https://github.com/psson/BGG-XML-APIs/wiki/Upgrade-to-%22Explore-Diversity%22-function)
 * GUI
 # Guidelines for work
-TODO comments
+[TODO comments](https://github.com/psson/BGG-XML-APIs/wiki/TODO-comments)
