@@ -2,6 +2,6 @@ The current function works but just grabs all unique games and expansions and ou
 
 # Needed improvements
 * Order games by date played - DONE
-* Output date of first play
+* Output date of first play - DONE
 # Adding link to first play of year
 Solution is probably adding the date and the play ID as a PS object to the dictionary
