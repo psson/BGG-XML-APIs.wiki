@@ -9,3 +9,6 @@ The project is in need of configuration files. As an example, my current 10x10 c
 # TODO comments in files
 Comments regarding config files should be written as:
 \# TODO: BGGConfig
+
+# Data format for config files
+JSON?
