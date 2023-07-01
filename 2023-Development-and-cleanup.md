@@ -5,7 +5,7 @@ The current state of the project is not satisfactory and needs som structured wo
 * [Export results to text files](https://github.com/psson/BGG-XML-APIs/wiki/Export-results-to-text-files)
 * [Improve calls to BGG XML API and API2](https://github.com/psson/BGG-XML-APIs/wiki/Improve-calls-to-BGG-XML-API-and-API2)
 * [Configuration files](https://github.com/psson/BGG-XML-APIs/wiki/Configuration-files)
-* [Upgrade to "Explore Diversity" function](https://github.com/psson/BGG-XML-APIs/wiki/Upgrade-to-%22Explore-Diversity%22-function)
+* **DONE** [Upgrade to "Explore Diversity" function](https://github.com/psson/BGG-XML-APIs/wiki/Upgrade-to-%22Explore-Diversity%22-function)
 # If there's time
 * [Ratings helper](https://github.com/psson/BGG-XML-APIs/wiki/Ratings-helper)
 * GUI
