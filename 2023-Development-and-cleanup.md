@@ -7,6 +7,7 @@ The current state of the project is not satisfactory and needs som structured wo
 * [Configuration files](https://github.com/psson/BGG-XML-APIs/wiki/Configuration-files)
 * **DONE** [Upgrade to "Explore Diversity" function](https://github.com/psson/BGG-XML-APIs/wiki/Upgrade-to-%22Explore-Diversity%22-function)
 # If there's time
+* [Categories challenge](https://github.com/psson/BGG-XML-APIs/wiki/Categories-Challenge)
 * [Ratings helper](https://github.com/psson/BGG-XML-APIs/wiki/Ratings-helper)
 * GUI
 # Guidelines for work
