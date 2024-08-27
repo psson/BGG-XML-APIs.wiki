@@ -7,11 +7,11 @@ The project is in need of configuration files. As an example, my current 10x10 c
 * Codes for colors
 
 # TODO comments in files
-Comments regarding config files should be written as:
-\# TODO: BGGConfig
+Started using TODO Tree
 
 # Data format for config files
-JSON?
+Format of config file is JSON
+Needs documentation in the project
 
 # Application of configs to functions
 Should all functions have a parameter for the config file?
@@ -22,4 +22,5 @@ Is there actually two kinds of stuff in the config file? The microbadge configs 
 Should the microbadge configs just be optional parameters with default values?
 
 ## Challenge update function
-Should there be a function that lists challenges from the config file and allows the user to choose what challenges to get updated data for?
+Created a function that takes a config file, lists the contained challenges in a GridView to allow the user to select one challenge.
+This then runs the appropriate function and returns the corresponding forum code.
